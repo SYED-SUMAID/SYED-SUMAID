@@ -40,4 +40,4 @@ Linux administration, CI/CD, and Python automation. Next on my list: MLOps, buil
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/syed-sumaid-altaf-b4ab72388)
+[LinkedIn](https://www.linkedin.com/in/syed-sumaid-b4ab72388)
