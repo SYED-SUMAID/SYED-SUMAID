@@ -1,83 +1,145 @@
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=22&duration=3500&pause=1200&color=C49A35&center=true&vCenter=true&width=650&lines=Syed+Sumaid;Backend+Development+%2F+Cloud+%2F+DevOps;Python+%E2%80%A2+FastAPI+%E2%80%A2+PostgreSQL" />
+\<img src="[https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=21&duration=3500&pause=1500&color=C5A24A&center=true&vCenter=true&width=700&height=45&lines=SYED+SUMAID;Backend+Development+%2F+Cloud+Infrastructure;Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono\&weight=400\&size=21\&duration=3500\&pause=1500\&color=C5A24A\&center=true\&vCenter=true\&width=700\&height=45\&lines=SYED+SUMAID;Backend+Development+%2F+Cloud+Infrastructure;Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker)" alt="Introduction" />
 
-<br/>
+\<br/>
 
-### ENGINEERING · BACKEND · INFRASTRUCTURE
+\<sub>DEVELOPER PORTFOLIO   /   2026\</sub>
 
-<br/>
+\<br/>\<br/>
 
-[GitHub](https://github.com/SYED-SUMAID) &nbsp; / &nbsp; [Blog Web App](https://github.com/verventech/blog-web-app)
 
-</div>
+\
 
----
 
-## About
+\</div>
 
-I work at the intersection of backend development and infrastructure.
-
-My primary interests are building APIs, designing relational databases, containerizing applications, and understanding how software moves from development to deployment.
-
-I value clean architecture, practical problem-solving, and understanding what's happening behind the interface.
+\<br/>
 
 ---
 
-## Technologies
+\<table>
+\<tr>
+\<td width="65%" valign="top">
 
-**Backend**
+### 01 — PROFILE
 
-![Python](https://img.shields.io/badge/Python-222222?style=flat-square&logo=python&logoColor=E5C15B)
-![FastAPI](https://img.shields.io/badge/FastAPI-222222?style=flat-square&logo=fastapi&logoColor=90D5C0)
-![REST API](https://img.shields.io/badge/REST_API-222222?style=flat-square&logo=fastapi&logoColor=white)
+I'm Syed Sumaid, a developer interested in backend engineering, cloud computing and infrastructure.
 
-**Database**
+My work revolves around building APIs, working with relational databases, developing application architecture and understanding how systems operate beyond the code.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-222222?style=flat-square&logo=postgresql&logoColor=9FC5E8)
-![SQL](https://img.shields.io/badge/SQL-222222?style=flat-square&logo=databricks&logoColor=white)
+I prefer practical engineering, clean implementations and learning through building.
 
-**Infrastructure & Tools**
+\</td>
+\<td width="35%" valign="top">
 
-![Docker](https://img.shields.io/badge/Docker-222222?style=flat-square&logo=docker&logoColor=9FC5E8)
-![Linux](https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=E5C15B)
-![Git](https://img.shields.io/badge/Git-222222?style=flat-square&logo=git&logoColor=E58B68)
-![GitHub](https://img.shields.io/badge/GitHub-222222?style=flat-square&logo=github&logoColor=white)
+### 02 — INTERESTS
 
-**Cloud & Infrastructure — Exploring**
+- Backend Engineering
+- API Development
+- Database Systems
+- Containerization
+- Cloud Infrastructure
+- Linux & Networking
 
-![AWS](https://img.shields.io/badge/AWS-222222?style=flat-square&logo=amazonwebservices&logoColor=E5C15B)
-![Terraform](https://img.shields.io/badge/Terraform-222222?style=flat-square&logo=terraform&logoColor=A99AE8)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-222222?style=flat-square&logo=kubernetes&logoColor=9FC5E8)
-
----
-
-## Selected Work
-
-### 01 / Blog Web Application
-
-A full-stack blogging platform built around backend development, authentication, and relational database design.
-
-**Stack:** Python · FastAPI · PostgreSQL · Docker
-
-[↗ Explore Repository](https://github.com/verventech/blog-web-app)
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## GitHub Activity
+## 03 — TECHNICAL STACK
 
-<div align="center">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SYED-SUMAID&show_icons=true&hide_border=true&bg_color=FFFFF0&title_color=967323&icon_color=967323&text_color=333333" height="155" />
+**BACKEND**
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SYED-SUMAID&layout=compact&hide_border=true&bg_color=FFFFF0&title_color=967323&text_color=333333" height="155" />
 
-</div>
+\
+
+
+**DATABASE**
+
+\
+
+
+\</td>
+\<td width="50%" valign="top">
+
+**INFRASTRUCTURE**
+
+
+
+\
+
+
+**CLOUD & ORCHESTRATION**
+
+
+\
+
+
+\</td> \</tr> \</table>
 
 ---
 
-<div align="center">
+## 04 — SELECTED PROJECT
 
-<sub>SYED SUMAID &nbsp; / &nbsp; SOFTWARE · SYSTEMS · ENGINEERING</sub>
+\<table>
+\<tr>
+\<td>
 
-</div>
+**01 / APPLICATION DEVELOPMENT**
+
+### Blog Web Application
+
+A blogging platform developed with a focus on backend architecture, authentication, database relationships and containerized deployment.
+
+**Built with**
+
+`Python`   `FastAPI`   `PostgreSQL`   `Docker`
+
+\<br/>
+
+[**EXPLORE PROJECT ↗**](https://github.com/verventech/blog-web-app)
+
+\</td> \</tr> \</table>
+
+---
+
+## 05 — ENGINEERING NOTES
+
+```python
+class Developer:
+    name = "Syed Sumaid"
+
+    interests = [
+        "Backend Engineering",
+        "Cloud Computing",
+        "DevOps",
+        "System Design"
+    ]
+
+    approach = "Understand the system. Build with purpose."
+```
+
+---
+
+\<div align="center">
+
+\<br/>
+
+\<sub>SYED SUMAID\</sub>
+
+\<br/>
+
+\<sub>BACKEND ENGINEERING   ·   CLOUD   ·   INFRASTRUCTURE\</sub>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=272727&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=272727\&height=3\&section=footer)" width="100%" />
+
+\</div>
+
