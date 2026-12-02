@@ -83,9 +83,7 @@ I prefer practical engineering, clean implementations and learning through build
 
 ## 04 — SELECTED PROJECT
 
-\<table>
-\<tr>
-\<td>
+\<table> \<tr> \<td>
 
 **01 / APPLICATION DEVELOPMENT**
 
@@ -138,3 +136,4 @@ class Developer:
 \<img src="[https://capsule-render.vercel.app/api?type=rect&color=272727&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=272727\&height=3\&section=footer)" width="100%" />
 
 \</div>
+
