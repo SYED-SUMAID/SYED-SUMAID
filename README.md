@@ -2,59 +2,104 @@
 
 # SYED SUMAID
 
-**Backend Development · Cloud · Infrastructure**
+### Backend Development · Cloud · DevOps
 
-`PYTHON` &nbsp; `FASTAPI` &nbsp; `POSTGRESQL` &nbsp; `DOCKER` &nbsp; `LINUX`
+Building practical applications and learning how systems work behind the interface.
 
 <br>
 
-[GitHub](https://github.com/SYED-SUMAID) &nbsp; · &nbsp; [Featured project](https://github.com/verventech/blog-web-app)
+[GitHub](https://github.com/SYED-SUMAID) &nbsp;·&nbsp;
+[Projects](#selected-projects) &nbsp;·&nbsp;
+[Tech Stack](#technology)
+
+<br>
 
 </div>
 
 ---
 
-## 01 / Profile
+## / ABOUT
 
-I'm a developer focused on backend engineering and the systems that support modern applications.
+I'm a developer interested in backend engineering, cloud computing and DevOps.
 
-I work with Python, FastAPI and PostgreSQL to build APIs and data-driven applications. I'm also developing my skills in Linux, Docker, CI/CD and cloud infrastructure.
+I enjoy building applications, understanding the infrastructure behind them, and improving my skills through practical projects.
 
-My approach is practical: understand the system, keep implementations clear, and build things that work.
+Currently exploring **AWS, containerization and CI/CD workflows**.
 
-## 02 / Toolkit
+---
 
-| Area | Technologies |
-|:--|:--|
-| **Backend** | Python · FastAPI · REST APIs |
-| **Data** | PostgreSQL · SQL · relational database design |
-| **Infrastructure** | Docker · Docker Compose · Linux |
-| **Delivery** | Git · GitHub · Jenkins · CI/CD |
-| **Cloud** | AWS — currently learning |
+## / SELECTED PROJECTS
 
-## 03 / Selected work
+<table>
+<tr>
+<td width="100%">
 
-### Blog Web Application
+### 01 — Blog Web App
 
-A full-stack blogging platform built with a React (Vite) frontend, FastAPI backend and PostgreSQL. The repository includes Docker-based setup and a Jenkins pipeline.
+A full-stack blogging platform built with a modern frontend, backend APIs and a relational database.
 
-**Focus areas:** authentication, API design, relational data, pagination, containerization and CI checks.
+**Stack**
 
-[**View repository and project README →**](https://github.com/verventech/blog-web-app)
+`React` `Vite` `FastAPI` `PostgreSQL` `Docker` `Jenkins`
 
-## 04 / Current technical interests
+**Focus areas**
 
-- Backend architecture and API design
-- PostgreSQL modelling, relationships and indexing
-- Docker and multi-container applications
-- Linux administration and networking
-- CI/CD and cloud deployment
+- Backend API development
+- Authentication and authorization
+- Database design and relationships
+- Containerized application deployment
+- CI/CD pipeline implementation
+
+<br>
+
+[VIEW REPOSITORY ↗](https://github.com/verventech/blog-web-app)
+
+</td>
+</tr>
+</table>
+
+---
+
+## / TECHNOLOGY
+
+**Languages & Backend**
+
+`Python` · `FastAPI` · `SQL`
+
+**Frontend**
+
+`HTML` · `CSS` · `JavaScript` · `React`
+
+**Database**
+
+`PostgreSQL`
+
+**Infrastructure & Tools**
+
+`Linux` · `Git` · `GitHub` · `Docker` · `Jenkins`
+
+**Currently Learning**
+
+`AWS` · `Cloud Computing` · `DevOps`
+
+---
+
+## / CURRENT FOCUS
+
+- Strengthening backend development fundamentals.
+- Learning AWS and cloud infrastructure.
+- Understanding Docker and container orchestration.
+- Exploring CI/CD and automation.
+- Building projects that solve practical problems.
 
 ---
 
 <div align="center">
 
-<sub>SYED SUMAID &nbsp; / &nbsp; BACKEND · SYSTEMS · INFRASTRUCTURE</sub>
+**BUILDING · LEARNING · IMPROVING**
+
+<br>
+
+<sub>© 2026 Syed Sumaid</sub>
 
 </div>
-
