@@ -18,9 +18,7 @@
 
 ---
 
-\<table>
-\<tr>
-\<td width="65%" valign="top">
+\<table> \<tr> \<td width="65%" valign="top">
 
 ### 01 — PROFILE
 
@@ -50,9 +48,7 @@ I prefer practical engineering, clean implementations and learning through build
 
 ## 03 — TECHNICAL STACK
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+\<table> \<tr> \<td width="50%" valign="top">
 
 **BACKEND**
 
@@ -142,4 +138,3 @@ class Developer:
 \<img src="[https://capsule-render.vercel.app/api?type=rect&color=272727&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=272727\&height=3\&section=footer)" width="100%" />
 
 \</div>
-
