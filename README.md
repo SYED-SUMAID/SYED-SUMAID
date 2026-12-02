@@ -1,139 +1,60 @@
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=21&duration=3500&pause=1500&color=C5A24A&center=true&vCenter=true&width=700&height=45&lines=SYED+SUMAID;Backend+Development+%2F+Cloud+Infrastructure;Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono\&weight=400\&size=21\&duration=3500\&pause=1500\&color=C5A24A\&center=true\&vCenter=true\&width=700\&height=45\&lines=SYED+SUMAID;Backend+Development+%2F+Cloud+Infrastructure;Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker)" alt="Introduction" />
+# SYED SUMAID
 
-\<br/>
+**Backend Development · Cloud · Infrastructure**
 
-\<sub>DEVELOPER PORTFOLIO   /   2026\</sub>
+`PYTHON` &nbsp; `FASTAPI` &nbsp; `POSTGRESQL` &nbsp; `DOCKER` &nbsp; `LINUX`
 
-\<br/>\<br/>
+<br>
 
+[GitHub](https://github.com/SYED-SUMAID) &nbsp; · &nbsp; [Featured project](https://github.com/verventech/blog-web-app)
 
-\
-
-
-\</div>
-
-\<br/>
+</div>
 
 ---
 
-\<table> \<tr> \<td width="65%" valign="top">
+## 01 / Profile
 
-### 01 — PROFILE
+I'm a developer focused on backend engineering and the systems that support modern applications.
 
-I'm Syed Sumaid, a developer interested in backend engineering, cloud computing and infrastructure.
+I work with Python, FastAPI and PostgreSQL to build APIs and data-driven applications. I'm also developing my skills in Linux, Docker, CI/CD and cloud infrastructure.
 
-My work revolves around building APIs, working with relational databases, developing application architecture and understanding how systems operate beyond the code.
+My approach is practical: understand the system, keep implementations clear, and build things that work.
 
-I prefer practical engineering, clean implementations and learning through building.
+## 02 / Toolkit
 
-\</td>
-\<td width="35%" valign="top">
+| Area | Technologies |
+|:--|:--|
+| **Backend** | Python · FastAPI · REST APIs |
+| **Data** | PostgreSQL · SQL · relational database design |
+| **Infrastructure** | Docker · Docker Compose · Linux |
+| **Delivery** | Git · GitHub · Jenkins · CI/CD |
+| **Cloud** | AWS — currently learning |
 
-### 02 — INTERESTS
-
-- Backend Engineering
-- API Development
-- Database Systems
-- Containerization
-- Cloud Infrastructure
-- Linux & Networking
-
-\</td>
-\</tr>
-\</table>
-
----
-
-## 03 — TECHNICAL STACK
-
-\<table> \<tr> \<td width="50%" valign="top">
-
-**BACKEND**
-
-
-\
-
-
-**DATABASE**
-
-\
-
-
-\</td>
-\<td width="50%" valign="top">
-
-**INFRASTRUCTURE**
-
-
-
-\
-
-
-**CLOUD & ORCHESTRATION**
-
-
-\
-
-
-\</td> \</tr> \</table>
-
----
-
-## 04 — SELECTED PROJECT
-
-\<table> \<tr> \<td>
-
-**01 / APPLICATION DEVELOPMENT**
+## 03 / Selected work
 
 ### Blog Web Application
 
-A blogging platform developed with a focus on backend architecture, authentication, database relationships and containerized deployment.
+A full-stack blogging platform built with a React (Vite) frontend, FastAPI backend and PostgreSQL. The repository includes Docker-based setup and a Jenkins pipeline.
 
-**Built with**
+**Focus areas:** authentication, API design, relational data, pagination, containerization and CI checks.
 
-`Python`   `FastAPI`   `PostgreSQL`   `Docker`
+[**View repository and project README →**](https://github.com/verventech/blog-web-app)
 
-\<br/>
+## 04 / Current technical interests
 
-[**EXPLORE PROJECT ↗**](https://github.com/verventech/blog-web-app)
-
-\</td> \</tr> \</table>
-
----
-
-## 05 — ENGINEERING NOTES
-
-```python
-class Developer:
-    name = "Syed Sumaid"
-
-    interests = [
-        "Backend Engineering",
-        "Cloud Computing",
-        "DevOps",
-        "System Design"
-    ]
-
-    approach = "Understand the system. Build with purpose."
-```
+- Backend architecture and API design
+- PostgreSQL modelling, relationships and indexing
+- Docker and multi-container applications
+- Linux administration and networking
+- CI/CD and cloud deployment
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<br/>
+<sub>SYED SUMAID &nbsp; / &nbsp; BACKEND · SYSTEMS · INFRASTRUCTURE</sub>
 
-\<sub>SYED SUMAID\</sub>
-
-\<br/>
-
-\<sub>BACKEND ENGINEERING   ·   CLOUD   ·   INFRASTRUCTURE\</sub>
-
-\<br/>\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=272727&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=272727\&height=3\&section=footer)" width="100%" />
-
-\</div>
+</div>
 
