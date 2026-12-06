@@ -1,99 +1,203 @@
-
 <div align="center">
 
-# SUMAID
-### Developer · DevOps Enthusiast
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:EEECE5,100:DCE6EC&height=190&section=header&text=SUMAID&fontSize=64&fontColor=263746&fontAlignY=43&desc=LINUX%20%2F%20DEVOPS%20%2F%20CLOUD&descSize=13&descAlignY=68&descColor=536777" />
 
-*Building, breaking, learning, and shipping.*
+<br>
 
-[GitHub](https://github.com/SYED-SUMAID) · [Projects](#projects) · [Changelog](#developer-changelog)
+**I build applications, automate workflows, and explore the systems behind them.**
+
+<br>
+
+[WORK](#selected-work) &nbsp;·&nbsp; [TOOLKIT](#toolkit) &nbsp;·&nbsp; [FIELD NOTES](#field-notes) &nbsp;·&nbsp; [CONTACT](#find-me)
 
 </div>
 
----
+<br>
 
-## `$ whoami`
+<table>
+<tr>
+<td width="62%" valign="top">
 
-I'm a developer interested in building applications and understanding the infrastructure behind them.
+### THE PERSON BEHIND THE TERMINAL
 
-Currently exploring backend development, containerization, automation and cloud technologies.
+I'm a developer with a growing focus on **Linux administration, DevOps and cloud infrastructure**.
 
----
+I enjoy working across the stack — from building backend APIs and connecting databases to containerizing applications, configuring services and automating deployments.
 
-## DEVELOPER CHANGELOG
+My approach is practical: build something, understand how it works, then improve it.
 
-A record of things I've built, learned and experimented with.
+</td>
+<td width="38%" valign="top">
 
-### `v1.4.0` — Current Release
-**Exploring Cloud & Automation**
+### CURRENT FOCUS
 
-- Working with AWS.
-- Exploring Jenkins CI/CD pipelines.
-- Learning Ansible automation.
-- Experimenting with infrastructure management.
+`01` Linux & system fundamentals
 
-### `v1.3.0` — Containerization
-**December 2026**
+`02` Docker & container workflows
 
-- Built multi-container applications.
-- Configured Docker Compose.
-- Implemented Nginx load balancing.
-- Worked with PostgreSQL containers.
+`03` CI/CD with Jenkins
 
-### `v1.2.0` — Backend Development
+`04` Automation & cloud
 
-- Built REST APIs using Python and FastAPI.
-- Integrated PostgreSQL.
-- Implemented authentication.
-- Explored application architecture.
+<br>
 
-### `v1.1.0` — Development Foundations
+**BASE**  
+India
 
-- Learned Git and GitHub.
-- Worked with Linux.
-- Explored Python and backend fundamentals.
+**MODE**  
+Learning by building
 
-### `v1.0.0` — Initial Commit
-
-- Started the development journey.
-- First experiments with programming and application development.
+</td>
+</tr>
+</table>
 
 ---
 
-## PROJECTS
+## 01 — SELECTED WORK
 
-| Project | Description | Stack |
-|---|---|---|
-| Blog Web App | Multi-user blogging platform | FastAPI, PostgreSQL, Docker |
-| InstaSphere | Instagram-inspired application | Python, PostgreSQL |
-| TaskFlow Pro | Task management application | PHP, Apache, PostgreSQL |
+*A few projects and practical repositories from my workspace.*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 01 / BLOG WEB APP
+
+A full-stack blogging application with authentication, posts, likes, comments and follows. Built with a containerized backend and frontend architecture.
+
+**STACK**  
+`FastAPI` `PostgreSQL` `Docker` `Nginx`
+
+[VIEW REPOSITORY ↗](https://github.com/SYED-SUMAID/blog-app)
+
+</td>
+<td width="50%" valign="top">
+
+#### 02 / TRAVEL APP · DEPLOYMENT
+
+A PHP and PostgreSQL travel application containerized with Docker Compose, with a Jenkins pipeline for deployment to staging and production VMs.
+
+**STACK**  
+`PHP` `PostgreSQL` `Docker Compose` `Jenkins`
+
+[VIEW REPOSITORY ↗](https://github.com/SYED-SUMAID/Travel-app-compose2)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 03 / DOCKER NOTES
+
+Hands-on Docker learning: images, containers, port mapping and the foundations of containerized application workflows.
+
+**STACK**  
+`Docker` `Linux` `Containers`
+
+[VIEW REPOSITORY ↗](https://github.com/SYED-SUMAID/Docker)
+
+</td>
+<td width="50%" valign="top">
+
+#### 04 / LINUX NOTES
+
+A practical collection of Linux commands and exercises for building confidence with the command line and system fundamentals.
+
+**STACK**  
+`Linux` `Shell` `CLI`
+
+[VIEW REPOSITORY ↗](https://github.com/SYED-SUMAID/Linux)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## CURRENTLY EXPLORING
+## 02 — TOOLKIT
 
-`Docker` · `Jenkins` · `Ansible` · `AWS` · `Terraform` · `Kubernetes`
-
----
-
-## TECH STACK
-
-**Languages:** Python, PHP, SQL
-
-**Backend:** FastAPI, REST APIs
-
-**Infrastructure:** Docker, Nginx, Jenkins
-
-**Tools:** Git, GitHub, Linux
-
-**Database:** PostgreSQL
-
----
+*Technologies I've used in projects and hands-on practice.*
 
 <div align="center">
 
-### `EOF`
+**LANGUAGES & BACKEND**
 
-*The journey is still in development.*
+<img src="https://skillicons.dev/icons?i=python,php,fastapi,postgres&theme=light" />
+
+<br><br>
+
+**SYSTEMS & INFRASTRUCTURE**
+
+<img src="https://skillicons.dev/icons?i=linux,docker,nginx,jenkins,bash&theme=light" />
+
+<br><br>
+
+**DEVELOPMENT TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" />
 
 </div>
+
+<br>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**HANDS-ON**
+
+- Linux command line
+- Python & FastAPI
+- PHP
+- PostgreSQL
+- Docker & Docker Compose
+- Nginx
+- Git & GitHub
+- Jenkins pipelines
+
+</td>
+<td width="50%" valign="top">
+
+**EXPLORING NEXT**
+
+- AWS
+- Ansible
+- Terraform
+- Kubernetes
+- Infrastructure as Code
+- Monitoring & observability
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03 — FIELD NOTES
+
+*A running log of what I'm learning and building.*
+
+| AREA | CURRENT WORK |
+|:--|:--|
+| **Linux** | Administration, shell and system fundamentals |
+| **Containers** | Docker images, networking and Compose |
+| **Delivery** | Jenkins pipelines and deployment workflows |
+| **Automation** | Ansible and repeatable infrastructure tasks |
+| **Cloud** | AWS fundamentals and infrastructure concepts |
+
+> I prefer documenting practical experiments, including what failed, how I debugged it and what I learned.
+
+---
+
+## 04 — FIND ME
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-SYED--SUMAID-263746?style=flat-square&logo=github&logoColor=white)](https://github.com/SYED-SUMAID)
+
+<br>
+
+<sub>AN OPEN WORKSPACE — ALWAYS LEARNING, ALWAYS ITERATING.</sub>
+
+</div>
+
